@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1686312843 source:c:\users\lana\desktop\c\projet1count\main.c
+	<stdio.h>
+	<stdlib.h>
+
